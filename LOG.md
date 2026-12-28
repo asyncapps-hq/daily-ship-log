@@ -447,4 +447,7 @@ Append-only craft tips (Asia/Kuala_Lumpur calendar days). One entry per day.
 ## 2026-12-28
 
 - **playwright:** Use webServer + baseURL in config so CI and local share one entry point.
+## 2026-12-29
+
+- **playwright:** trace: on-first-retry beats always-on traces for signal vs artifact bloat.
 
