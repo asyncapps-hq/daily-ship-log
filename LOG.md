@@ -453,4 +453,7 @@ Append-only craft tips (Asia/Kuala_Lumpur calendar days). One entry per day.
 ## 2026-12-30
 
 - **playwright:** Keep e2e workers low when tests share one server or database — races fake flakes.
+## 2026-12-31
+
+- **playwright:** Sandbox HOME / state dirs in e2e so a suite never wipes a developer machine.
 
